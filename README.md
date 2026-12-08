@@ -1,2 +1,4 @@
-# Social-Media-Competitor-Analysis-assign1
-Social media audit and competitor analysis of Nat Habit and Forest Essentials across Instagram and LinkedIn.
+# Social Media Competitor Analysis
+
+## Project Overview
+This project presents a comparative social media audit of two Indian beauty and personal care brands: Nat Habit and Forest Essentials.
